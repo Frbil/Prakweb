@@ -1,0 +1,8 @@
+/vendor
+/.env
+/.phpunit.cache
+/database/*.sqlite
+/bootstrap/cache/*.php
+/storage/*.key
+/storage/logs/*.log
+/public/storage
