@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111827">
+    <title>Masuk - FlipPlay</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script defer src="./config.js"></script>
+    <script defer src="./app.js"></script>
+</head>
+<body data-page="login">
+    <header class="site-header">
+        <a class="brand" href="./index.html"><span class="brand-mark">F</span><span>flip<span class="brand-accent">play</span></span></a>
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <a class="nav-link" href="./index.html">Jelajahi</a>
+            <a class="nav-link hidden" id="creator-link" href="./creator.html">Creator Studio</a>
+            <span class="nav-group" id="guest-links"><a class="nav-link" href="./login.html">Masuk</a><a class="button button-small" href="./register.html">Daftar gratis</a></span>
+            <span class="nav-group hidden" id="signed-in"><span class="user-chip" id="user-chip"></span><button class="button button-quiet button-small" id="logout-button" type="button">Keluar</button></span>
+        </nav>
+    </header>
+    <main class="auth-layout">
+        <section class="auth-aside">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> SELAMAT DATANG KEMBALI</p>
+            <h1>Ceritamu<br>menunggumu.</h1>
+            <p>Masuk untuk melanjutkan menjelajahi karya-karya pilihan dari kreator FlipPlay.</p>
+            <div class="auth-quote"><span>“</span><p>Satu cerita bisa mengubah cara kita melihat dunia.</p></div>
+        </section>
+        <section class="auth-card">
+            <p class="eyebrow">AKUN FLIPPLAY</p>
+            <h2>Masuk ke akunmu</h2>
+            <p class="muted">Belum punya akun? <a href="./register.html">Daftar di sini</a></p>
+            <p class="status-message" id="auth-notice" role="status" aria-live="polite"></p>
+            <form id="auth-form" novalidate>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required>
+                <small class="field-error" data-error-for="email"></small>
+                <label for="password">Kata sandi</label>
+                <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required>
+                <small class="field-error" data-error-for="password"></small>
+                <button class="button button-wide" type="submit">Masuk <span aria-hidden="true">→</span></button>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="brand brand-footer" href="./index.html"><span class="brand-mark">F</span><span>flip<span class="brand-accent">play</span></span></a><span>Temukan cerita berikutnya.</span><span>© FlipPlay</span></footer>
+</body>
+</html>

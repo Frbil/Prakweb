@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+backend/.env
+backend/vendor/
+backend/database/*.sqlite
+backend/public/storage
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local

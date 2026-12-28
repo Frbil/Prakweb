@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111827">
+    <title>Creator Studio - FlipPlay</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script defer src="./config.js"></script>
+    <script defer src="./app.js"></script>
+</head>
+<body data-page="creator">
+    <header class="site-header">
+        <a class="brand" href="./index.html"><span class="brand-mark">F</span><span>flip<span class="brand-accent">play</span></span></a>
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <a class="nav-link" href="./index.html">Jelajahi</a>
+            <a class="nav-link hidden" id="creator-link" href="./creator.html">Creator Studio</a>
+            <span class="nav-group" id="guest-links"><a class="nav-link" href="./login.html">Masuk</a><a class="button button-small" href="./register.html">Daftar gratis</a></span>
+            <span class="nav-group hidden" id="signed-in"><span class="user-chip" id="user-chip"></span><button class="button button-quiet button-small" id="logout-button" type="button">Keluar</button></span>
+        </nav>
+    </header>
+    <main class="studio-main">
+        <section class="studio-heading">
+            <div><p class="eyebrow"><span class="eyebrow-dot"></span> RUANG KREATOR</p><h1>Creator Studio</h1><p class="muted">Bagikan cerita dan kelola konten FlipPlay-mu.</p></div>
+            <a class="button button-quiet" href="./index.html">← Lihat FlipPlay</a>
+        </section>
+        <section class="studio-layout">
+            <div class="studio-form-panel">
+                <p class="eyebrow">KONTEN BARU</p>
+                <h2>Unggah karyamu</h2>
+                <p class="muted">Gambar sampul opsional, JPG/PNG/WebP hingga 2 MB.</p>
+                <p class="status-message" id="create-status" role="status" aria-live="polite"></p>
+                <form id="media-form" enctype="multipart/form-data" novalidate>
+                    <label for="title">Judul</label>
+                    <input id="title" name="title" type="text" maxlength="180" placeholder="Judul kontenmu" required>
+                    <small class="field-error" data-error-for="title"></small>
+                    <label for="type">Jenis</label>
+                    <select id="type" name="type">
+                        <option value="anime">Anime</option>
+                        <option value="drama">Drama</option>
+                        <option value="manga">Manga</option>
+                        <option value="light_novel">Light Novel</option>
+                    </select>
+                    <small class="field-error" data-error-for="type"></small>
+                    <label for="genre">Genre</label>
+                    <input id="genre" name="genre" type="text" maxlength="100" required>
+                    <small class="field-error" data-error-for="genre"></small>
+                    <label for="year">Tahun</label>
+                    <input id="year" name="year" type="number" min="1900" required>
+                    <small class="field-error" data-error-for="year"></small>
+                    <label for="description">Deskripsi <span class="label-hint">opsional</span></label>
+                    <textarea id="description" name="description" rows="5" maxlength="5000" placeholder="Ceritakan sedikit tentang karyamu..."></textarea>
+                    <small class="field-error" data-error-for="description"></small>
+                    <label for="thumbnail">Gambar sampul <span class="label-hint">opsional</span></label>
+                    <input id="thumbnail" name="thumbnail" type="file" accept="image/jpeg,image/png,image/webp">
+                    <small class="field-error" data-error-for="thumbnail"></small>
+                    <button class="button button-wide" type="submit">Publikasikan konten <span aria-hidden="true">→</span></button>
+                </form>
+            </div>
+            <div class="studio-library">
+                <div class="section-heading studio-library-heading"><div><p class="eyebrow">KARYAMU</p><h2>Konten terbit</h2></div></div>
+                <p class="status-message" id="creator-status" role="status" aria-live="polite">Memuat konten...</p>
+                <div class="creator-list" id="creator-list"></div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="brand brand-footer" href="./index.html"><span class="brand-mark">F</span><span>flip<span class="brand-accent">play</span></span></a><span>Temukan cerita berikutnya.</span><span>© FlipPlay</span></footer>
+</body>
+</html>

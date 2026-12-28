@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111827">
+    <title>FlipPlay - Temukan cerita berikutnya</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script defer src="./config.js"></script>
+    <script defer src="./app.js"></script>
+</head>
+<body data-page="home">
+    <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="FlipPlay beranda">
+            <span class="brand-mark">F</span><span>flip<span class="brand-accent">play</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <a class="nav-link" href="./index.html">Jelajahi</a>
+            <a class="nav-link hidden" id="creator-link" href="./creator.html">Creator Studio</a>
+            <span class="nav-group" id="guest-links">
+                <a class="nav-link" href="./login.html">Masuk</a>
+                <a class="button button-small" href="./register.html">Daftar gratis</a>
+            </span>
+            <span class="nav-group hidden" id="signed-in">
+                <span class="user-chip" id="user-chip"></span>
+                <button class="button button-quiet button-small" id="logout-button" type="button">Keluar</button>
+            </span>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> CERITA BARU, SETIAP HARI</p>
+                <h1>Tekan play.<br><span>Temukan duniamu.</span></h1>
+                <p class="hero-description">Jelajahi karya kreator, temukan tontonan baru, dan simpan cerita favoritmu di satu tempat.</p>
+                <a class="button" href="#discover">Jelajahi FlipPlay <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <div class="art-play"><span></span></div>
+                <div class="art-note note-top">YOUR NEXT<br>FAVORITE</div>
+                <div class="art-note note-bottom">▶ &nbsp; PLAY SOMETHING GOOD</div>
+                <div class="art-spark spark-one">✳</div>
+                <div class="art-spark spark-two">✦</div>
+            </div>
+        </section>
+
+        <section class="content-section" id="discover">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PILIHAN UNTUKMU</p>
+                    <h2>Jelajahi konten</h2>
+                </div>
+                <p class="section-aside">Dibuat oleh para kreator FlipPlay</p>
+            </div>
+            <form id="filter-form">
+                <input name="search" type="search" placeholder="Cari judul" aria-label="Cari judul">
+                <input name="genre" type="text" placeholder="Genre" aria-label="Genre">
+                <select name="available" aria-label="Ketersediaan">
+                    <option value="">Semua status</option>
+                    <option value="1">Tersedia</option>
+                    <option value="0">Tidak tersedia</option>
+                </select>
+                <button class="button button-small" type="submit">Cari</button>
+            </form>
+            <p class="status-message" id="media-status" role="status" aria-live="polite">Memuat konten...</p>
+            <div class="media-grid" id="media-list" aria-live="polite"></div>
+            <nav class="pagination hidden" id="pagination" aria-label="Halaman konten"></nav>
+        </section>
+        <section class="content-section hidden" id="collection-section">
+            <h2>Koleksiku</h2>
+            <p class="status-message" id="collection-status" role="status"></p>
+            <ul id="collection-list"></ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand brand-footer" href="./index.html"><span class="brand-mark">F</span><span>flip<span class="brand-accent">play</span></span></a>
+        <span>Temukan cerita berikutnya.</span>
+        <span>© FlipPlay</span>
+    </footer>
+</body>
+</html>
